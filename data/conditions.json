@@ -20,13 +20,21 @@
     },
     {
       "id": "waiver_flexibility",
-      "label": "Federal posture on accountability",
-      "value": 1,
-      "display": "More waivers",
-      "unit": "ESEA flexibility signalled",
-      "asOf": "July 2025",
-      "source": "ed_waiver_letter_2025",
-      "note": "The Department signalled renewed interest in state flexibility and waivers under ESSA, which widens the variation in what a school rating means from state to state."
+      "label": "States granted ESEA 'Returning Education to the States' waivers",
+      "value": 10,
+      "display": "10",
+      "unit": "Iowa first; Oklahoma and Nebraska ninth and tenth",
+      "delta": {
+        "text": "Oklahoma and Nebraska approved Nov 10, up from 8",
+        "sentiment": "neutral"
+      },
+      "asOf": "Nov 10, 2026",
+      "source": [
+        "ed_res_ok_ne_2026",
+        "ed_res_ohio_2026",
+        "ed_res_indiana_2026"
+      ],
+      "note": "Most consolidate federal funding streams (more than $164M across the ten). Indiana's goes furthest on accountability, removing the requirement that academic indicators carry much greater weight in high school ratings. Nebraska's approval also made it the 28th state with Ed-Flex authority to waive some federal requirements for its own districts."
     },
     {
       "id": "nsize",
@@ -98,9 +106,12 @@
         },
         {
           "headline": "Federal flexibility is expanding, not contracting.",
-          "detail": "The Department signalled renewed openness to ESEA waivers in July 2025. More state variation follows, which makes cross-state comparison of a model's results harder precisely as networks try to expand across state lines.",
+          "detail": "Ten states now hold ESEA waivers under the Department's Returning Education to the States initiative; Oklahoma and Nebraska became the ninth and tenth on November 10, 2026, and 28 states now hold Ed-Flex authority to waive some federal requirements for their own districts. Most waivers are about money, consolidating federal funding streams, but two reach accountability: Indiana no longer has to give academic indicators much greater weight in high school ratings, and Arkansas may count advanced students' high school test results in place of grade-level tests. More state variation follows, which makes cross-state comparison of a model's results harder precisely as networks try to expand across state lines.",
           "source": [
-            "ed_waiver_letter_2025",
+            "ed_res_ok_ne_2026",
+            "ed_res_ohio_2026",
+            "ed_res_indiana_2026",
+            "ed_res_arkansas_2026",
             "nciea_accountability_2026"
           ]
         },
@@ -223,6 +234,18 @@
             "irs_fstc_states_2026",
             "irs_fstc_2026"
           ]
+        },
+        {
+          "cells": [
+            "U.S. Department of Education, Charter Schools Program",
+            "Eight new state-entity grants worth $416.1 million in total expected funding, awarded September 8, 2026 through the Department of Labor: Texas Education Agency $149.2M, The Mind Trust $68.9M, Florida $53.9M, South Carolina $48.2M, Michigan $38.6M, Excellent Schools Washington $33.3M, Delaware $16.0M, North Dakota $8.0M",
+            "Federal start-up and replication money is at a high and concentrated in a few states, Texas above all. For a funder, it lowers the cost of opening in those states and raises the premium on knowing which of the new schools work"
+          ],
+          "tier": "Sept 2026",
+          "source": [
+            "ed_csp_se_2026",
+            "ed_csp_2025"
+          ]
         }
       ]
     },
@@ -241,16 +264,22 @@
         },
         {
           "headline": "Whether AI-first schools are a model or a marketing claim.",
-          "detail": "Operators publish top-percentile results on external instruments; researchers point out there is no comparison group, the population is self-selected and tuition-paying, and that a 2025 review found intelligent tutoring barely beats non-AI tutoring built on the same active-learning principles.",
-          "source": "sciam_alpha_2026"
+          "detail": "Operators publish top-percentile results on external instruments; researchers point out there is no comparison group, the population is self-selected and tuition-paying, and that a 2025 review found intelligent tutoring barely beats non-AI tutoring built on the same active-learning principles. The autumn moved the argument without settling it: the New York Times reported that only 42% of Alpha students met the company's own '2x' growth standard in both subjects, and, as summarised by Fortune, that about half of its K-8 students missed the math target. Stanford's November 2026 review of 52 causal studies of generative AI in education found it more likely to help when students use it to learn than when it does their work, and only five of the new student-facing studies were in U.S. K-12. None of this is an evaluation of an AI-first school, and no public-school pilot yet runs the full model against a comparison group.",
+          "source": [
+            "sciam_alpha_2026",
+            "nyt_alpha_2026",
+            "fortune_alpha_2026",
+            "scale_ai_evidence_2026_11"
+          ]
         },
         {
           "headline": "How many microschool students exist.",
-          "detail": "Estimates run from 750,000 to 2 million depending on definition, and most microschools sit outside state assessment entirely. The Center's own 2026 survey reports that operators now rank growth in nonacademic learning as their most desired student outcome, so the measurement gap is becoming a design choice rather than a growing pain. A sector that cannot be counted cannot be evaluated, which is an argument for funding measurement before models.",
+          "detail": "Estimates run from 750,000 to 2 million depending on definition, and most microschools sit outside state assessment entirely. The Center's own 2026 survey reports that operators now rank growth in nonacademic learning as their most desired student outcome, so the measurement gap is becoming a design choice rather than a growing pain. The Center's first outcome study, of 43 self-selected microschools in 20 states, found average growth 'generally consistent with expected trajectories', no better or worse than expected, alongside very high family satisfaction. A sector that cannot be counted cannot be evaluated, which is an argument for funding measurement before models.",
           "source": [
             "rand_microschools",
             "cap_microschools",
-            "nmc_sector_2026"
+            "nmc_sector_2026",
+            "nmc_experience_2026"
           ]
         },
         {

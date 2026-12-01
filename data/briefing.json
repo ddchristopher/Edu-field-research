@@ -1,8 +1,66 @@
 {
-  "edition": "October 2026",
-  "generated": "2026-10-01",
-  "summary": "PISA 2025 put U.S. 15-year-olds at 463 in mathematics, statistically level with 2022, while OECD averages fell to their lowest recorded levels in math and reading: the United States moved up the table by standing still. For school models the month's most consequential development was not an evaluation but an intake, as Houston ISD opened the first non-selective, district-run test of the two-hour AI model, and 30 states filed to join a federal scholarship tax credit that begins routing demand-side capital in January 2027. Against that, the first well-powered randomized trial of a course-integrated AI tutor found it cut final grades by 0.37 SD by displacing coursework that already worked, which is the failure mode an AI-first design has no fallback for.",
+  "edition": "December 2026",
+  "generated": "2026-12-01",
+  "summary": "The evidence on AI-first schools still comes from journalists and operators rather than evaluators: further reporting on Alpha School's internal data, summarised by Fortune on November 14, found about half of its K-8 students missed the company's math growth target, while Unbound Academy's reported first-year scores remained unconfirmed on any Arizona state page as of December 1. Stanford's November review of 52 causal studies concluded that generative AI helps learning more when students use it to understand material than when it does their work, with only five new student-facing studies set in U.S. K-12, which keeps the evidence on AI as a classroom tool well ahead of the evidence on AI as a school design. On the conditions side, Oklahoma and Nebraska became the ninth and tenth states with ESEA Returning Education to the States waivers on November 10, AEI's absenteeism tracker reached 32 states with 2025–26 data, and the federal continuing resolution runs out on December 11 with NAPCS's annual charter enrollment count still unpublished.",
   "items": [
+    {
+      "date": "2026-11-24",
+      "tag": "Data",
+      "headline": "AEI's tracker reaches 32 states with 2025–26 chronic absenteeism data",
+      "detail": "AEI added Maine, Oregon, North Dakota, Florida and Vermont on November 24, up from 23 states on October 30 and six in August. The first six states to report all declined; AEI has not yet published a direction count across all 32.",
+      "implication": "With most states now in, the 2025–26 national picture is close; any network's attendance claim for last year should be read against its own state's published rate, not the 2024–25 national 22.6%.",
+      "source": "r2l_tracker"
+    },
+    {
+      "date": "2026-11-14",
+      "tag": "AI",
+      "headline": "More of Alpha's internal data: about half of K-8 students missed the math target",
+      "detail": "Fortune, summarising the New York Times's review of the network's data, reports that about half of Alpha's K-8 private-campus students missed the goal of learning math twice as fast and roughly one in five missed the reading target; of students who began at or below the 50th percentile nationally in math, 37% met the 2x goal by winter. Company documents reviewed by the Times show more than 2,600 public school students in Texas and South Carolina using Alpha's platform. Houston superintendent Mike Miles told the Times students spent more time on the apps than planned. These are reporters' readings of operator data, not an evaluation.",
+      "implication": "The weakest results are among students who started behind, the population a public-school funder cares about most, so the 2,600 public-school users are where an independent comparison is now both possible and most needed.",
+      "source": [
+        "fortune_alpha_2026",
+        "nyt_alpha_2026"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "tag": "Policy",
+      "headline": "Oklahoma and Nebraska become the ninth and tenth states with ESEA 'Returning Education to the States' waivers",
+      "detail": "Through 2029 Oklahoma plans to consolidate over $3.5 million and Nebraska nearly $3 million in federal state-activity funds; across all ten waiver states more than $164 million is now available. Nebraska also received Ed-Flex authority, which the Department says 28 states now hold.",
+      "implication": "These two waivers consolidate funding rather than change accountability, but the count keeps rising, and each one adds to the state-by-state variation a multi-state network has to explain to its funders.",
+      "source": [
+        "ed_res_ok_ne_2026",
+        "ed_res_ohio_2026"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "tag": "AI",
+      "headline": "Stanford review: 52 causal studies, and AI helps most when students use it to learn",
+      "detail": "The AI Hub for Education's November update counts 52 studies meeting its causal standard, up from 20 in March 2026. AI appears more likely to support learning when students use it to understand new material than when it produces work for them; offloading can reduce learning, and positive student experiences often do not turn into better outcomes. Five of the new student-facing studies were in U.S. K-12 settings, against none in March, and most of the base is postsecondary and preprint.",
+      "implication": "The evidence supports funding specific uses of AI inside a structured school, not AI as the school, and the K-12 base is still too thin to underwrite a whole-school design on it.",
+      "source": "scale_ai_evidence_2026_11"
+    },
+    {
+      "date": "2026-10-30",
+      "tag": "Policy",
+      "headline": "Ohio becomes the eighth state with an ESEA 'Returning Education to the States' waiver",
+      "detail": "Ohio may consolidate more than $38 million in federal funds through 2029, bringing the total across the eight approved states to more than $158 million. Its waiver also loosens Title III-A spending rules and the provider-list requirement for Title I direct student services. Earlier waivers went further on accountability: Indiana's (June 16) removed the requirement that academic indicators receive much greater weight, and Arkansas's (July 7) lets advanced students' high school test results count.",
+      "implication": "Each waiver makes a school rating mean something slightly different from state to state, so a network expanding across state lines should plan to fund its own common outcome measure rather than rely on state ratings.",
+      "source": [
+        "ed_res_ohio_2026",
+        "ed_res_indiana_2026",
+        "ed_res_arkansas_2026"
+      ]
+    },
+    {
+      "date": "2026-10-23",
+      "tag": "AI",
+      "headline": "New York Times: only 42% of Alpha students met the company's own '2x' growth standard",
+      "detail": "Working from internal learning data, the Times reported that only 42 percent of Alpha School students progressed twice as fast in both math and reading, the '2x' standard featured in the company's marketing. The figure is a reporter's reading of operator data, not an evaluation, and there is still no comparison group.",
+      "implication": "Treat the '2x' claim as a target the operator misses for most of its own students, and make any grant to an AI-first design conditional on an independent comparison group, which no current public-school pilot provides.",
+      "source": "nyt_alpha_2026"
+    },
     {
       "date": "2026-10",
       "tag": "AI",
@@ -10,6 +68,14 @@
       "detail": "In a trial of 2,379 undergraduates and 30 instructors across disciplines at one large U.S. public university, access to a built-in AI tutor reduced final grades by 0.37 standard deviations and learning-management-system participation by 0.90 SD among sections of the same course, with larger estimated losses for first-generation students. The authors read it as displacement of activities that already worked rather than a failure to teach. This is undergraduate evidence at a single site, not K-12.",
       "implication": "The strongest counterweight yet to the AI-first premise: a portfolio should require any AI-centred design to show it is not crowding out the instruction it replaced.",
       "source": "edwp_ai_tutor_2026"
+    },
+    {
+      "date": "2026-10",
+      "tag": "Math",
+      "headline": "ACT class of 2026: composite 19.2, math flat at 19.0",
+      "detail": "1,463,293 graduates had an ACT composite, up from 1,380,130. The mean composite fell from 19.4 to 19.2, math rose from 18.9 to 19.0 and 30% met the math benchmark (29% in 2025). ACT dropped science from the composite for tests from September 2025, so year-on-year comparison is imperfect.",
+      "implication": "Alongside the SAT's gains, the ACT says high school math has stopped falling but is not recovering, which keeps secondary math a gap no proven school model has yet shown it closes at scale.",
+      "source": "act_2026"
     },
     {
       "date": "2026-09-29",
@@ -21,6 +87,14 @@
         "collegeboard_sat_2026",
         "collegeboard_sat100_2026"
       ]
+    },
+    {
+      "date": "2026-09-16",
+      "tag": "Data",
+      "headline": "First microschool outcome study finds growth about as expected",
+      "detail": "The National Microschooling Center's study of 43 microschools in 20 states, using 2025–26 student and parent surveys and math and ELA assessments, found average academic growth 'generally consistent with expected trajectories', with students performing 'no better or worse than expected', stronger in ELA than math. 97% of responding families were satisfied. The sample is self-selected and there is no comparison group.",
+      "implication": "The sector's own first look is a null result on academics against very high satisfaction, which is what a funder should expect to keep seeing until microschools are measured on a common test against comparable students.",
+      "source": "nmc_experience_2026"
     },
     {
       "date": "2026-09-14",
@@ -42,6 +116,17 @@
       "source": [
         "pisa2025_nces",
         "pisa2025_oecd"
+      ]
+    },
+    {
+      "date": "2026-09-08",
+      "tag": "Funding",
+      "headline": "Charter Schools Program awards $416M to eight state grantees, led by Texas",
+      "detail": "The FY 2026 state-entity grants, issued through the Department of Labor, total $416.1 million in expected funding: Texas Education Agency $149.2M, The Mind Trust $68.9M, Florida $53.9M, South Carolina $48.2M, Michigan $38.6M, Excellent Schools Washington $33.3M, Delaware $16.0M and North Dakota $8.0M. It follows the record $500 million CSP round of September 2025.",
+      "implication": "Federal start-up money is concentrated in a handful of states, so philanthropic dollars there can shift from subsidising openings toward evaluating which new schools work.",
+      "source": [
+        "ed_csp_se_2026",
+        "ed_csp_2025"
       ]
     },
     {
@@ -91,19 +176,23 @@
       "implication": "Vendor defaults are outrunning district policy, which raises the value of models that control their own stack."
     },
     {
+      "date": "2026-09-02",
+      "tag": "Policy",
+      "headline": "ProPublica and Texas Tribune: Alpha expands through vouchers; Unbound's preliminary scores far below projections",
+      "detail": "After Texas rejected its charter bid, Alpha grew to more than 30 Texas campuses, most accepted into the state's voucher program, and now runs private schools in 17 states and Puerto Rico. Preliminary state scores presented to Unbound Academy's board showed 28% proficient in English language arts against a projected 65% and 10% in math against a projected 60%; Arizona has not yet published them.",
+      "implication": "Demand-side funding lets an AI-first design grow without passing an authorizer, which shifts the job of demanding evidence from the state to funders.",
+      "source": [
+        "propublica_alpha_2026",
+        "az_ade_assessment_data"
+      ]
+    },
+    {
       "date": "2026-08-31",
       "tag": "Math",
       "headline": "EdWeek's math tracker counts 22 states with math laws since 2022",
       "detail": "Nine state actions in 2026 alone, including automatic enrollment in advanced math in Arizona, Georgia and Iowa. Screening and intervention requirements are the most common elements.",
       "source": "edweek_math_tracker",
       "implication": "State mandates are converging on screening and intervention, which favours models that already embed both."
-    },
-    {
-      "date": "2026-08-28",
-      "tag": "Data",
-      "headline": "First six states report 2025–26 chronic absenteeism; all declined",
-      "detail": "Colorado, Connecticut, Georgia, Louisiana, Massachusetts and Rhode Island posted declines; Rhode Island is within half a point of its pre-pandemic rate.",
-      "source": "r2l_tracker"
     },
     {
       "date": "2026-08-28",
@@ -128,23 +217,25 @@
       "implication": "The cheapest AI bet, adding a tutor to an existing school, returns roughly 0.06 to 0.08 SD a year. That is the bar an AI-first redesign must clear."
     },
     {
+      "date": "2026-08-17",
+      "tag": "AI",
+      "headline": "NBER: AI hints add value in math practice only when built into a mastery workflow",
+      "detail": "A randomized experiment with more than 6,000 Hamilton County middle-school students found AI support slowed progress but improved accuracy after mistakes. Mastery progression alone did not raise scores a week later; the clearest delayed gains, marginally significant, came when AI was embedded in the mastery workflow.",
+      "implication": "Evidence for AI as a tool inside a structured school, not for AI as the school: fund designs that specify the practice structure, not the model.",
+      "source": "nber_ai_mastery_2026"
+    },
+    {
       "date": "2026-08",
       "tag": "AI",
-      "headline": "Houston ISD converts two elementary schools to AI-centred 'Future 2' schools",
+      "headline": "Houston ISD converts two elementary schools to 'Future 2' schools",
       "detail": "From 2026-27, C. Martinez and Gregg elementary schools become pre-K-8 'Future 2' schools with a curriculum that prioritises interpersonal skills and real-world experience alongside core academics, staffed by teachers hired to support students working through AI-powered platforms. There are no academic requirements for admission and currently enrolled students carry over by default, with an opt-out to a nearby school. Scientific American reported the district pilots as tests of the Alpha School model.",
-      "implication": "The first chance to see the two-hour AI model run on a neighbourhood intake rather than a tuition-paying one; results against comparable HISD schools would be the first evidence on this design that is not the operator’s own.",
+      "implication": "Corrected in November: the district's own materials say the first four hours follow its standard curriculum and only top-percentile students opt into the AI platform, so these campuses test a redesigned school day rather than the two-hour AI model.",
       "source": [
         "hisd_future2_2026",
+        "hisd_future2_ftr_2026",
         "hisd_future2_schools_2026",
         "sciam_alpha_2026"
       ]
-    },
-    {
-      "date": "2026-07-15",
-      "tag": "Data",
-      "headline": "NWEA links chronic absenteeism to slower recovery, especially in math",
-      "detail": "Across 2,000 districts from 2019 to 2024, high-absenteeism districts were about 50% further from recovery in math than in reading.",
-      "source": "nwea_absenteeism_2026"
     },
     {
       "date": "2026-06-30",
@@ -160,23 +251,6 @@
       "detail": "Four new agreements move special-education programming to HHS and civil-rights, privacy and desegregation work to Justice; Title I administration is shifting to Labor.",
       "source": "ed_iaa_2026",
       "implication": "The evidence and data infrastructure a diligence process relies on is being reorganised while it is being used."
-    },
-    {
-      "date": "2026-06-16",
-      "tag": "Math",
-      "headline": "Texas STAAR: Algebra I up 7 points; grade-8 math access doubles",
-      "detail": "54% of Algebra I test-takers met grade level in the end-of-course results released June 10; the grades 3–8 release shows 32% of 7th graders took the grade-8 math test, up from 16% in 2023.",
-      "source": [
-        "tea_staar_2026",
-        "tea_staar_eoc_2026"
-      ]
-    },
-    {
-      "date": "2026-06-08",
-      "tag": "AI",
-      "headline": "Common Sense census: 86% of kids 9–17 use AI, 24% daily",
-      "detail": "Three-quarters say school has discussed AI rules; just over half were taught to use it safely; nearly half have never discussed AI safety with a parent.",
-      "source": "csm_census_2026"
     },
     {
       "date": "2026-05-26",
@@ -237,30 +311,6 @@
       "implication": "Any assessment-based accountability claim now has to survive widespread unsupervised AI use."
     },
     {
-      "date": "2026-02-24",
-      "tag": "Data",
-      "headline": "NWEA: one school in three recovered in a subject, one in seven in both",
-      "detail": "Study of 5 million students in 9,326 schools; high-poverty schools made the largest gains but are least likely to be recovered.",
-      "source": "nwea_recovery_2026",
-      "implication": "Two-thirds of schools are still below 2019, which is the size of the addressable problem."
-    },
-    {
-      "date": "2026-02-03",
-      "tag": "Policy",
-      "headline": "FY 2026 deal funds Education at $79B; Title I and IDEA up $20M each",
-      "detail": "Level funding for most K-12 programs; a provision blocks transferring ED funds to other agencies without congressional direction.",
-      "source": "fy26_approps",
-      "implication": "Federal funding held, so state and philanthropic capital remain the swing factor for new schools."
-    },
-    {
-      "date": "2025-12-04",
-      "tag": "Funding",
-      "headline": "City Fund and Bloomberg commit $20M to HBCU charter partnerships",
-      "detail": "Ten million dollars each, with UNCF as partner. Two Alabama schools are live: I Dream Big Academy in Tuscaloosa with Stillman College, opened August 2025, and D.C. Wolfe Charter School with Tuskegee University, reopening as a conversion charter in fall 2026.",
-      "implication": "New-school formation is being routed through anchor institutions, a structural bet on community trust and teacher pipelines.",
-      "source": "cityfund_bloomberg_2025"
-    },
-    {
       "date": "2025-11-14",
       "tag": "Data",
       "headline": "Charters added 111,349 students while districts lost 221,729",
@@ -269,17 +319,6 @@
       "source": [
         "napcs_enrollment_2025",
         "napcs_brief_pdf"
-      ]
-    },
-    {
-      "date": "2025-07-29",
-      "tag": "Policy",
-      "headline": "Education Department signals renewed ESEA waiver flexibility",
-      "detail": "A Dear Colleague letter indicated openness to state flexibility and waivers under ESSA, at a moment when assessment researchers are questioning whether accountability systems identify the right schools at all.",
-      "implication": "More state variation makes cross-state comparison of a network's results harder exactly as networks try to expand across state lines.",
-      "source": [
-        "ed_waiver_letter_2025",
-        "nciea_accountability_2026"
       ]
     },
     {
@@ -293,39 +332,36 @@
   ],
   "upcoming": [
     {
-      "date": "2026-10",
+      "date": "2026-12-11",
+      "what": "Continuing resolution expires",
+      "why": "Congress must pass FY 2027 appropriations or another stopgap. Under the CR, Education programs run at FY 2026 rates; IES, NCES and the What Works Clearinghouse are inside the perimeter, mid-restructuring, and the Charter Schools Program runs at its FY 2026 level until a full-year bill passes.",
+      "source": "cr_fy2027"
+    },
+    {
+      "date": "2026-12",
       "what": "NAPCS enrollment report and state charter counts",
-      "why": "Not yet published as of October 1. Whether the charter-district divergence held for a seventh year sets the growth ceiling for every model in the portfolio.",
+      "why": "Still not published as of December 1 (last year's brief appeared November 14). Whether the charter-district divergence held for a seventh year sets the growth ceiling for every model in the portfolio.",
       "source": "napcs_enrollment_2025"
     },
     {
-      "date": "2026-10",
-      "what": "ACT results for the class of 2026",
-      "why": "The class of 2025 averaged 19.4. The SAT showed math recovering but still below 2020, so the ACT math composite is the cross-check.",
-      "source": "act_2025"
-    },
-    {
-      "date": "2026-11",
+      "date": "2026-12",
       "what": "Arizona's 2025–26 report cards, including Unbound Academy's first AASA results",
-      "why": "The first state-test evidence on the two-hour AI model with a non-tuition intake. As of October 2, 2026 the state's report cards publish only through 2024–25.",
-      "source": "az_reportcard_unbound"
+      "why": "The first official state-test evidence on the two-hour AI model with a non-tuition intake. ProPublica reported preliminary scores of 28% proficient in English and 10% in math; as of December 1 the school's public report card still opens on 2024–25, and a new math and ELA file on the Department's data page could not be opened for this edition.",
+      "source": [
+        "az_reportcard_unbound",
+        "az_ade_assessment_data"
+      ]
     },
     {
-      "date": "2026-11",
-      "what": "AEI Return to Learn: additional 2025-26 state absenteeism data",
-      "why": "Whether the sub-1-point improvement of 2024-25 becomes the new normal.",
+      "date": "2027-01",
+      "what": "AEI Return to Learn: remaining 2025–26 state absenteeism data",
+      "why": "32 states now have 2025–26 data. Whether the early declines hold across them decides if the sub-1-point improvement of 2024–25 was the floor.",
       "source": "r2l_tracker"
-    },
-    {
-      "date": "2026-12-11",
-      "what": "Continuing resolution expires",
-      "why": "Congress must pass FY 2027 appropriations or another CR. IES, NCES and the What Works Clearinghouse are inside the perimeter, mid-restructuring.",
-      "source": "cr_fy2027"
     },
     {
       "date": "2027-01",
       "what": "NAEP 2026 reading and math (grades 4 and 8)",
-      "why": "The first Nation’s Report Card since 2024 and the first fully post-relief snapshot; U.S. history and civics follow in summer 2027.",
+      "why": "NCES lists the release as winter 2027 (estimated). The first Nation’s Report Card since 2024 and the first fully post-relief snapshot; U.S. history and civics follow in summer 2027.",
       "source": "naep2026_schedule"
     },
     {
@@ -379,6 +415,32 @@
         "Corrected the microschool student range from 750,000–2.1 million back to 750,000–2 million: the higher bound does not appear on the Center’s own pages.",
         "Removed the House vote count on the continuing resolution, which is not in the enacted text; dated the Gallup (Sept 7) and SAT (Sept 29) items precisely.",
         "Unbound Academy: confirmed from Arizona’s own report-card system that 2025–26 results are not yet published there, and said so in the row."
+      ]
+    },
+    {
+      "edition": "November 2026",
+      "date": "2026-11-01",
+      "changes": [
+        "School models: Alpha School row updated with the New York Times finding (42% met the operator's own '2x' standard in both subjects) and ProPublica/Texas Tribune's Texas Preparatory School comparison; Unbound Academy row now quotes the preliminary 28% ELA and 10% math proficiency reported by ProPublica, labelled as unpublished by the state. Tiers unchanged: no independent evaluation has published.",
+        "Correction: the Alpha School row, the school-models finding and the August Houston briefing item no longer describe Houston ISD's Future 2 campuses as a non-selective test of the two-hour AI model. HISD's own announcement and its April 28 'For the Record' post say the first four hours follow the district's standard curriculum, only top-percentile MAP students opt into the AI platform, and AI does not deliver instruction independently.",
+        "School models and Conditions for scale: added the FY 2026 Charter Schools Program state-entity grants ($416.1M, eight grantees) to the funder chips and the capital table.",
+        "Conditions for scale: replaced the 'More waivers' KPI with a count of ESEA Returning Education to the States waivers (8, Ohio on October 30) and rewrote the flexibility finding around the Indiana and Arkansas accountability changes; the AI-first disagreement entry now carries the NYT figure.",
+        "AI and learning: added the NBER Hamilton County mastery-practice experiment (Working Paper 35621) to the evidence table.",
+        "Landscape and math: ACT class of 2026 (composite 19.2, math 19.0, 30% meeting the math benchmark) added to the graduation tile note and the math findings; AEI absenteeism tile now counts 23 states with 2025–26 data.",
+        "Pruned briefing items older than four months that no longer source a headline figure (Texas STAAR, Common Sense census, NWEA recovery, FY 2026 appropriations, City Fund and Bloomberg, the 2025 waiver letter); their figures remain in the section files.",
+        "Left unchanged for want of a newer primary source: NAPCS charter enrollment (2025 brief), CREDO NCSS3, KIPP and BARR effects, NAEP 2024, PDK 2025, Walton and City Fund capital, IES restructuring status, the 30-state scholarship tax credit count. Arizona has not published Unbound Academy's 2025–26 results."
+      ]
+    },
+    {
+      "edition": "December 2026",
+      "date": "2026-12-01",
+      "changes": [
+        "School models: Alpha School row adds the further internal-data findings reported by the New York Times and summarised by Fortune (about half of K-8 students missed the math target; 37% of students starting at or below the 50th percentile met the 2x goal; 2,600+ public school students on the platform in Texas and South Carolina). Unbound Academy row updated: as of December 1 its preliminary scores are still not confirmed on an Arizona state page. Microschools row adds the National Microschooling Center's first outcome study (43 schools, growth about as expected). Tiers unchanged: no independent evaluation has published.",
+        "Conditions for scale: ESEA Returning Education to the States waiver KPI 8 → 10 (Oklahoma and Nebraska, November 10; more than $164M consolidated; 28 Ed-Flex states); the AI-first and microschool disagreement entries now carry the November evidence.",
+        "AI: added Stanford SCALE's November 2026 evidence review (52 causal studies) to the top of the learning-evidence table.",
+        "Landscape: states reporting 2025–26 chronic absenteeism 23 → 32 (AEI, November 24).",
+        "Briefing: December edition, five new items; three superseded or older absenteeism items pruned.",
+        "Left unchanged for want of a newer primary source: NAPCS charter enrollment (2024–25), CREDO NCSS3, KIPP and BARR effects, NAEP 2024, IES restructuring status, Walton and City Fund capital figures, national absenteeism rate (22.6%, 2024–25)."
       ]
     }
   ]
