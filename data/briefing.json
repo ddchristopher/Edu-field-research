@@ -1,8 +1,46 @@
 {
-  "edition": "November 2026",
-  "generated": "2026-11-01",
-  "summary": "The month's most consequential evidence on AI-first schools came from journalists rather than evaluators: the New York Times reported that only 42% of Alpha School students met the company's own '2x' growth standard in both math and reading, and ProPublica and The Texas Tribune reported preliminary scores of 28% proficient in English and 10% in math at Unbound Academy, far below its charter projections and not yet published by Arizona. Federal policy kept loosening the measurement system a school model is judged by, with Ohio becoming the eighth state to receive an ESEA Returning Education to the States waiver on October 30, while the Charter Schools Program's eight new state grants put $416 million of start-up capital into play, $149 million of it in Texas. The ACT class of 2026 composite slipped to 19.2 with math flat, NAPCS's charter enrollment count and Arizona's official 2025–26 results were still unpublished on November 1, and a new Hamilton County experiment found AI hints help only when built into a structured practice workflow.",
+  "edition": "December 2026",
+  "generated": "2026-12-01",
+  "summary": "The evidence on AI-first schools still comes from journalists and operators rather than evaluators: further reporting on Alpha School's internal data, summarised by Fortune on November 14, found about half of its K-8 students missed the company's math growth target, while Unbound Academy's reported first-year scores remained unconfirmed on any Arizona state page as of December 1. Stanford's November review of 52 causal studies concluded that generative AI helps learning more when students use it to understand material than when it does their work, with only five new student-facing studies set in U.S. K-12, which keeps the evidence on AI as a classroom tool well ahead of the evidence on AI as a school design. On the conditions side, Oklahoma and Nebraska became the ninth and tenth states with ESEA Returning Education to the States waivers on November 10, AEI's absenteeism tracker reached 32 states with 2025–26 data, and the federal continuing resolution runs out on December 11 with NAPCS's annual charter enrollment count still unpublished.",
   "items": [
+    {
+      "date": "2026-11-24",
+      "tag": "Data",
+      "headline": "AEI's tracker reaches 32 states with 2025–26 chronic absenteeism data",
+      "detail": "AEI added Maine, Oregon, North Dakota, Florida and Vermont on November 24, up from 23 states on October 30 and six in August. The first six states to report all declined; AEI has not yet published a direction count across all 32.",
+      "implication": "With most states now in, the 2025–26 national picture is close; any network's attendance claim for last year should be read against its own state's published rate, not the 2024–25 national 22.6%.",
+      "source": "r2l_tracker"
+    },
+    {
+      "date": "2026-11-14",
+      "tag": "AI",
+      "headline": "More of Alpha's internal data: about half of K-8 students missed the math target",
+      "detail": "Fortune, summarising the New York Times's review of the network's data, reports that about half of Alpha's K-8 private-campus students missed the goal of learning math twice as fast and roughly one in five missed the reading target; of students who began at or below the 50th percentile nationally in math, 37% met the 2x goal by winter. Company documents reviewed by the Times show more than 2,600 public school students in Texas and South Carolina using Alpha's platform. Houston superintendent Mike Miles told the Times students spent more time on the apps than planned. These are reporters' readings of operator data, not an evaluation.",
+      "implication": "The weakest results are among students who started behind, the population a public-school funder cares about most, so the 2,600 public-school users are where an independent comparison is now both possible and most needed.",
+      "source": [
+        "fortune_alpha_2026",
+        "nyt_alpha_2026"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "tag": "Policy",
+      "headline": "Oklahoma and Nebraska become the ninth and tenth states with ESEA 'Returning Education to the States' waivers",
+      "detail": "Through 2029 Oklahoma plans to consolidate over $3.5 million and Nebraska nearly $3 million in federal state-activity funds; across all ten waiver states more than $164 million is now available. Nebraska also received Ed-Flex authority, which the Department says 28 states now hold.",
+      "implication": "These two waivers consolidate funding rather than change accountability, but the count keeps rising, and each one adds to the state-by-state variation a multi-state network has to explain to its funders.",
+      "source": [
+        "ed_res_ok_ne_2026",
+        "ed_res_ohio_2026"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "tag": "AI",
+      "headline": "Stanford review: 52 causal studies, and AI helps most when students use it to learn",
+      "detail": "The AI Hub for Education's November update counts 52 studies meeting its causal standard, up from 20 in March 2026. AI appears more likely to support learning when students use it to understand new material than when it produces work for them; offloading can reduce learning, and positive student experiences often do not turn into better outcomes. Five of the new student-facing studies were in U.S. K-12 settings, against none in March, and most of the base is postsecondary and preprint.",
+      "implication": "The evidence supports funding specific uses of AI inside a structured school, not AI as the school, and the K-12 base is still too thin to underwrite a whole-school design on it.",
+      "source": "scale_ai_evidence_2026_11"
+    },
     {
       "date": "2026-10-30",
       "tag": "Policy",
@@ -14,14 +52,6 @@
         "ed_res_indiana_2026",
         "ed_res_arkansas_2026"
       ]
-    },
-    {
-      "date": "2026-10-30",
-      "tag": "Data",
-      "headline": "AEI's tracker now holds 2025–26 chronic absenteeism data for 23 states",
-      "detail": "AEI added California, Illinois, Indiana and Mississippi on October 30, up from six states in August. All of the first six (CO, CT, GA, LA, MA, RI) declined; AEI has not yet published a direction count across all 23.",
-      "implication": "Attendance remains the input most school models can move fastest; once the 23-state picture is summarised it sets the baseline any model's attendance claim should be compared against.",
-      "source": "r2l_tracker"
     },
     {
       "date": "2026-10-23",
@@ -57,6 +87,14 @@
         "collegeboard_sat_2026",
         "collegeboard_sat100_2026"
       ]
+    },
+    {
+      "date": "2026-09-16",
+      "tag": "Data",
+      "headline": "First microschool outcome study finds growth about as expected",
+      "detail": "The National Microschooling Center's study of 43 microschools in 20 states, using 2025–26 student and parent surveys and math and ELA assessments, found average academic growth 'generally consistent with expected trajectories', with students performing 'no better or worse than expected', stronger in ELA than math. 97% of responding families were satisfied. The sample is self-selected and there is no comparison group.",
+      "implication": "The sector's own first look is a null result on academics against very high satisfaction, which is what a funder should expect to keep seeing until microschools are measured on a common test against comparable students.",
+      "source": "nmc_experience_2026"
     },
     {
       "date": "2026-09-14",
@@ -158,13 +196,6 @@
     },
     {
       "date": "2026-08-28",
-      "tag": "Data",
-      "headline": "First six states report 2025–26 chronic absenteeism; all declined",
-      "detail": "Colorado, Connecticut, Georgia, Louisiana, Massachusetts and Rhode Island posted declines; Rhode Island is within half a point of its pre-pandemic rate.",
-      "source": "r2l_tracker"
-    },
-    {
-      "date": "2026-08-28",
       "tag": "AI",
       "headline": "Anthropic adds a district-managed tier to Claude for Teachers",
       "detail": "The free individual tier for verified U.S. K-12 educators launched July 14 with standards-aligned lesson planning, nine ed-tech integrations and no model training on teacher data.",
@@ -207,13 +238,6 @@
       ]
     },
     {
-      "date": "2026-07-15",
-      "tag": "Data",
-      "headline": "NWEA links chronic absenteeism to slower recovery, especially in math",
-      "detail": "Across 2,000 districts from 2019 to 2024, high-absenteeism districts were about 50% further from recovery in math than in reading.",
-      "source": "nwea_absenteeism_2026"
-    },
-    {
       "date": "2026-06-30",
       "tag": "Data",
       "headline": "AEI: absenteeism improved less than a point in 2024–25",
@@ -236,18 +260,6 @@
       "source": "gallup_ai_2026"
     },
     {
-      "date": "2026-05",
-      "tag": "Data",
-      "headline": "Microschooling sector analysis: half the sector depends on state choice funding",
-      "detail": "The National Microschooling Center's 2026 survey of 1,000 microschools across all 50 states, DC and Puerto Rico finds one in five open six years or longer and 45% open three to five years. Half report that their families receive state school-choice funding and three in five rely mainly on family tuition, with 66% offering sliding-scale discounts. The survey does not settle the size of the sector; estimates of students attending still run from 750,000 to 2 million. For the first time, operators named growth in nonacademic learning as their most desired student outcome.",
-      "implication": "A sector maturing in operations while moving away from measurable academic outcomes, so a funder wanting evidence here has to pay for the measurement as well as the school.",
-      "source": [
-        "nmc_sector_2026",
-        "rand_microschools",
-        "cap_microschools"
-      ]
-    },
-    {
       "date": "2026-05-13",
       "tag": "Data",
       "headline": "Education Scorecard finds a U-shaped recovery and a 'learning recession' dating to 2013",
@@ -261,6 +273,18 @@
       "detail": "Up 6.6% from FY 2023, the final year of federal pandemic relief. Instruction was 58.8% of current spending.",
       "source": "census_finance_2024",
       "implication": "The cost baseline any new model is compared against, in the last year before relief funds expired."
+    },
+    {
+      "date": "2026-05",
+      "tag": "Data",
+      "headline": "Microschooling sector analysis: half the sector depends on state choice funding",
+      "detail": "The National Microschooling Center's 2026 survey of 1,000 microschools across all 50 states, DC and Puerto Rico finds one in five open six years or longer and 45% open three to five years. Half report that their families receive state school-choice funding and three in five rely mainly on family tuition, with 66% offering sliding-scale discounts. The survey does not settle the size of the sector; estimates of students attending still run from 750,000 to 2 million. For the first time, operators named growth in nonacademic learning as their most desired student outcome.",
+      "implication": "A sector maturing in operations while moving away from measurable academic outcomes, so a funder wanting evidence here has to pay for the measurement as well as the school.",
+      "source": [
+        "nmc_sector_2026",
+        "rand_microschools",
+        "cap_microschools"
+      ]
     },
     {
       "date": "2026-04-28",
@@ -308,33 +332,36 @@
   ],
   "upcoming": [
     {
-      "date": "2026-11",
-      "what": "NAPCS enrollment report and state charter counts",
-      "why": "Not yet published as of November 1 (last year's brief appeared November 14). Whether the charter-district divergence held for a seventh year sets the growth ceiling for every model in the portfolio.",
-      "source": "napcs_enrollment_2025"
-    },
-    {
-      "date": "2026-11",
-      "what": "Arizona's 2025–26 report cards, including Unbound Academy's first AASA results",
-      "why": "The first official state-test evidence on the two-hour AI model with a non-tuition intake. ProPublica reported preliminary scores of 28% proficient in English and 10% in math; as of November 1, 2026 Arizona's report cards and assessment files run only through 2024–25. Last year's file was posted in October.",
-      "source": "az_reportcard_unbound"
+      "date": "2026-12-11",
+      "what": "Continuing resolution expires",
+      "why": "Congress must pass FY 2027 appropriations or another stopgap. Under the CR, Education programs run at FY 2026 rates; IES, NCES and the What Works Clearinghouse are inside the perimeter, mid-restructuring, and the Charter Schools Program runs at its FY 2026 level until a full-year bill passes.",
+      "source": "cr_fy2027"
     },
     {
       "date": "2026-12",
-      "what": "AEI Return to Learn: additional 2025-26 state absenteeism data",
-      "why": "23 states now have 2025–26 data. Whether the early declines hold across them decides if the sub-1-point improvement of 2024–25 was the floor.",
-      "source": "r2l_tracker"
+      "what": "NAPCS enrollment report and state charter counts",
+      "why": "Still not published as of December 1 (last year's brief appeared November 14). Whether the charter-district divergence held for a seventh year sets the growth ceiling for every model in the portfolio.",
+      "source": "napcs_enrollment_2025"
     },
     {
-      "date": "2026-12-11",
-      "what": "Continuing resolution expires",
-      "why": "Congress must pass FY 2027 appropriations or another CR. IES, NCES and the What Works Clearinghouse are inside the perimeter, mid-restructuring.",
-      "source": "cr_fy2027"
+      "date": "2026-12",
+      "what": "Arizona's 2025–26 report cards, including Unbound Academy's first AASA results",
+      "why": "The first official state-test evidence on the two-hour AI model with a non-tuition intake. ProPublica reported preliminary scores of 28% proficient in English and 10% in math; as of December 1 the school's public report card still opens on 2024–25, and a new math and ELA file on the Department's data page could not be opened for this edition.",
+      "source": [
+        "az_reportcard_unbound",
+        "az_ade_assessment_data"
+      ]
+    },
+    {
+      "date": "2027-01",
+      "what": "AEI Return to Learn: remaining 2025–26 state absenteeism data",
+      "why": "32 states now have 2025–26 data. Whether the early declines hold across them decides if the sub-1-point improvement of 2024–25 was the floor.",
+      "source": "r2l_tracker"
     },
     {
       "date": "2027-01",
       "what": "NAEP 2026 reading and math (grades 4 and 8)",
-      "why": "The first Nation’s Report Card since 2024 and the first fully post-relief snapshot; U.S. history and civics follow in summer 2027.",
+      "why": "NCES lists the release as winter 2027 (estimated). The first Nation’s Report Card since 2024 and the first fully post-relief snapshot; U.S. history and civics follow in summer 2027.",
       "source": "naep2026_schedule"
     },
     {
@@ -402,6 +429,18 @@
         "Landscape and math: ACT class of 2026 (composite 19.2, math 19.0, 30% meeting the math benchmark) added to the graduation tile note and the math findings; AEI absenteeism tile now counts 23 states with 2025–26 data.",
         "Pruned briefing items older than four months that no longer source a headline figure (Texas STAAR, Common Sense census, NWEA recovery, FY 2026 appropriations, City Fund and Bloomberg, the 2025 waiver letter); their figures remain in the section files.",
         "Left unchanged for want of a newer primary source: NAPCS charter enrollment (2025 brief), CREDO NCSS3, KIPP and BARR effects, NAEP 2024, PDK 2025, Walton and City Fund capital, IES restructuring status, the 30-state scholarship tax credit count. Arizona has not published Unbound Academy's 2025–26 results."
+      ]
+    },
+    {
+      "edition": "December 2026",
+      "date": "2026-12-01",
+      "changes": [
+        "School models: Alpha School row adds the further internal-data findings reported by the New York Times and summarised by Fortune (about half of K-8 students missed the math target; 37% of students starting at or below the 50th percentile met the 2x goal; 2,600+ public school students on the platform in Texas and South Carolina). Unbound Academy row updated: as of December 1 its preliminary scores are still not confirmed on an Arizona state page. Microschools row adds the National Microschooling Center's first outcome study (43 schools, growth about as expected). Tiers unchanged: no independent evaluation has published.",
+        "Conditions for scale: ESEA Returning Education to the States waiver KPI 8 → 10 (Oklahoma and Nebraska, November 10; more than $164M consolidated; 28 Ed-Flex states); the AI-first and microschool disagreement entries now carry the November evidence.",
+        "AI: added Stanford SCALE's November 2026 evidence review (52 causal studies) to the top of the learning-evidence table.",
+        "Landscape: states reporting 2025–26 chronic absenteeism 23 → 32 (AEI, November 24).",
+        "Briefing: December edition, five new items; three superseded or older absenteeism items pruned.",
+        "Left unchanged for want of a newer primary source: NAPCS charter enrollment (2024–25), CREDO NCSS3, KIPP and BARR effects, NAEP 2024, IES restructuring status, Walton and City Fund capital figures, national absenteeism rate (22.6%, 2024–25)."
       ]
     }
   ]

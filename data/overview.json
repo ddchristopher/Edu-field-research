@@ -320,11 +320,11 @@
         {
           "id": "absent_2026_early",
           "label": "States reporting 2025–26 rates",
-          "display": "23",
-          "value": 23,
-          "asOf": "Oct 30, 2026",
+          "display": "32",
+          "value": 32,
+          "asOf": "Nov 24, 2026",
           "source": "r2l_tracker",
-          "note": "Up from six in August. The first six to report (CO, CT, GA, LA, MA, RI) all declined; AEI added California, Illinois, Indiana and Mississippi on October 30 but has not yet published a direction count across all 23."
+          "note": "Up from six in August and 23 on October 30; AEI added Maine, Oregon, North Dakota, Florida and Vermont on November 24. The first six to report (CO, CT, GA, LA, MA, RI) all declined; AEI has not yet published a direction count across all 32."
         },
         {
           "id": "absent_recovery_drag",

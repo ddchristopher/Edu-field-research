@@ -330,6 +330,14 @@
       "rows": [
         {
           "cells": [
+            "Evidence review: generative AI in education (Stanford SCALE AI Hub, Nov 2026)",
+            "Synthesis of 52 RCTs and quasi-experiments that met a WWC-based standard, up from 20 in March 2026; studies published through June 2026",
+            "AI appears more likely to support learning when students use it to understand material than when it produces work for them, and offloading can reduce learning; neither use consistently improves it. Positive student experiences often do not translate into better outcomes. Five of the 28 new student-facing studies were in U.S. K-12, against none in March; most are postsecondary, and many are unreviewed preprints."
+          ],
+          "source": "scale_ai_evidence_2026_11"
+        },
+        {
+          "cells": [
             "Khanmigo AI tutor in middle-school math (Oreopoulos & Low, NBER, Aug 2026)",
             "Two-year cluster RCT, 18 Tennessee middle schools, daily remedial math; tutor set to coach, not answer",
             "+1.3 national percentile ranks per term (≈0.06–0.08 SD per year; 0.14 SD implied for a full year of active use). Gains resemble Khan practice without AI. Median student messaged the tutor on a third of practice days and in 17% of sessions with a mistake."

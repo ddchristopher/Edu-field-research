@@ -55,8 +55,8 @@
   },
   "r2l_tracker": {
     "org": "AEI Return to Learn Tracker",
-    "title": "Chronic Absenteeism: 2017–2026 (updated Oct 30, 2026)",
-    "date": "2026-10-30",
+    "title": "Chronic Absenteeism: 2017–2026 (updated Nov 24, 2026)",
+    "date": "2026-11-24",
     "url": "https://www.returntolearntracker.net/"
   },
   "futureed_enrollment": {
@@ -823,8 +823,8 @@
   },
   "az_reportcard_unbound": {
     "org": "Arizona Department of Education",
-    "title": "Arizona School Report Cards: Unbound Academy (Oro Valley, grades 4-8; charter, online). Published years run through fiscal 2025 (2024-25) as of November 1, 2026",
-    "date": "2026-11-01",
+    "title": "Arizona School Report Cards: Unbound Academy (Oro Valley, grades 4-8; charter, online). The public report card still opens on 2024-25 as of December 1, 2026",
+    "date": "2026-12-01",
     "url": "https://azreportcards.azed.gov/schools/detail/1002640"
   },
   "act_2026": {
@@ -883,8 +883,8 @@
   },
   "az_ade_assessment_data": {
     "org": "Arizona Department of Education",
-    "title": "Accountability & Research Data: state assessment files (latest posted: FY 2025, October 2025; no FY 2026 file as of November 1, 2026)",
-    "date": "2026-11-01",
+    "title": "Accountability & Research Data: state assessment files (latest labelled file: FY 2025, October 2025; an unlabelled math and ELA file was added in November 2026)",
+    "date": "2026-12-01",
     "url": "https://www.azed.gov/accountability-research/data"
   },
   "hisd_future2_ftr_2026": {
@@ -892,5 +892,29 @@
     "title": "For the Record: Future 2 Schools",
     "date": "2026-04-28",
     "url": "https://hisdnow.houstonisd.org/p/~board/for-the-record/post/future-2-schools"
+  },
+  "ed_res_ok_ne_2026": {
+    "org": "U.S. Department of Education",
+    "title": "U.S. Department of Education Approves Oklahoma and Nebraska’s Returning Education to the States Waivers",
+    "date": "2026-11-10",
+    "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-approves-oklahoma-and-nebraskas-returning-education-states-waivers"
+  },
+  "scale_ai_evidence_2026_11": {
+    "org": "Stanford SCALE AI Hub for Education",
+    "title": "The Evidence Base on AI in K-12: A November 2026 Review",
+    "date": "2026-11-10",
+    "url": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review"
+  },
+  "fortune_alpha_2026": {
+    "org": "Fortune",
+    "title": "Wealthy parents pay $75,000 for Alpha’s two-hour AI school day. Half of its K-8 students missed the math target",
+    "date": "2026-11-14",
+    "url": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals/"
+  },
+  "nmc_experience_2026": {
+    "org": "National Microschooling Center",
+    "title": "Measuring the Microschool Experience: A National Analysis of Student Experiences, Family Perspectives, and Learning Outcomes",
+    "date": "2026-09-16",
+    "url": "https://microschoolingcenter.org/news-blog/experience"
   }
 }
