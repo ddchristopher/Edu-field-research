@@ -362,6 +362,14 @@
         },
         {
           "cells": [
+            "AI literacy tutor with and without human support (Robinson et al., EdWorkingPaper 26-1451, June 2026)",
+            "Two RCTs, about 350 students in grades 1 to 5 in two high-poverty districts; AI platform used independently vs. with an in-person tutor focused on engagement, not instruction",
+            "Nearly half of students in the independent group never used the platform; those who did averaged 2 to 5 minutes a week against two scheduled 30-minute sessions. Human support raised engagement 71–80% but added only 1 to 4 minutes a week, and the intervention did not improve reading achievement. A null result driven by dosage: the authors note they never reached the use needed to test the tool."
+          ],
+          "source": "edwp_access_ai_2026"
+        },
+        {
+          "cells": [
             "AI assistance on math and reading tasks (Liu et al., Apr 2026)",
             "Three randomized experiments, 1,222 participants",
             "AI help raised in-task performance but cut persistence and later unassisted performance: students finish faster and learn less."

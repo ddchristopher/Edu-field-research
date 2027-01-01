@@ -21,20 +21,21 @@
     {
       "id": "waiver_flexibility",
       "label": "States granted ESEA 'Returning Education to the States' waivers",
-      "value": 10,
-      "display": "10",
-      "unit": "Iowa first; Oklahoma and Nebraska ninth and tenth",
+      "value": 11,
+      "display": "11",
+      "unit": "Iowa first; Idaho eleventh",
       "delta": {
-        "text": "Oklahoma and Nebraska approved Nov 10, up from 8",
+        "text": "Idaho approved Dec 2, up from 10",
         "sentiment": "neutral"
       },
-      "asOf": "Nov 10, 2026",
+      "asOf": "Dec 2, 2026",
       "source": [
+        "ed_res_idaho_2026",
         "ed_res_ok_ne_2026",
-        "ed_res_ohio_2026",
-        "ed_res_indiana_2026"
+        "ed_res_indiana_2026",
+        "ed_edflex_30_2026"
       ],
-      "note": "Most consolidate federal funding streams (more than $164M across the ten). Indiana's goes furthest on accountability, removing the requirement that academic indicators carry much greater weight in high school ratings. Nebraska's approval also made it the 28th state with Ed-Flex authority to waive some federal requirements for its own districts."
+      "note": "Most consolidate federal funding streams; the Department puts the total that can now be consolidated at more than $167M across the 11. Indiana's goes furthest on accountability, removing the requirement that academic indicators carry much greater weight in high school ratings. Separately, Mississippi became the 30th state with Ed-Flex authority to waive some federal requirements for its own districts on December 2."
     },
     {
       "id": "nsize",
@@ -67,11 +68,14 @@
       "id": "next_naep",
       "label": "Next national achievement reading",
       "value": 2027,
-      "display": "Jan 2027",
+      "display": "Feb 25, 2027",
       "unit": "NAEP 2026, grades 4 and 8",
-      "asOf": "scheduled",
-      "source": "naep2026_schedule",
-      "note": "The first Report Card since 2024 and the first fully post-relief snapshot. Until it lands, state tests and NWEA are the only signal on whether recovery continued."
+      "asOf": "announced Dec 15, 2026",
+      "source": [
+        "naep2026_release_date",
+        "naep2026_schedule"
+      ],
+      "note": "The Governing Board set the release for February 25, 2027: math and reading, grades 4 and 8, for the nation, states and selected urban districts. The first Report Card since 2024 and the first fully post-relief snapshot."
     },
     {
       "id": "facilities_capital",
@@ -106,10 +110,11 @@
         },
         {
           "headline": "Federal flexibility is expanding, not contracting.",
-          "detail": "Ten states now hold ESEA waivers under the Department's Returning Education to the States initiative; Oklahoma and Nebraska became the ninth and tenth on November 10, 2026, and 28 states now hold Ed-Flex authority to waive some federal requirements for their own districts. Most waivers are about money, consolidating federal funding streams, but two reach accountability: Indiana no longer has to give academic indicators much greater weight in high school ratings, and Arkansas may count advanced students' high school test results in place of grade-level tests. More state variation follows, which makes cross-state comparison of a model's results harder precisely as networks try to expand across state lines.",
+          "detail": "Eleven states now hold ESEA waivers under the Department's Returning Education to the States initiative; Idaho became the eleventh on December 2, 2026, the same day Mississippi became the 30th state with Ed-Flex authority to waive some federal requirements for its own districts. Most waivers are about money, consolidating federal funding streams, but two reach accountability: Indiana no longer has to give academic indicators much greater weight in high school ratings, and Arkansas may count advanced students' high school test results in place of grade-level tests. More state variation follows, which makes cross-state comparison of a model's results harder precisely as networks try to expand across state lines.",
           "source": [
+            "ed_res_idaho_2026",
+            "ed_edflex_30_2026",
             "ed_res_ok_ne_2026",
-            "ed_res_ohio_2026",
             "ed_res_indiana_2026",
             "ed_res_arkansas_2026",
             "nciea_accountability_2026"
@@ -155,13 +160,14 @@
           "label": "The federal evidence clearinghouse",
           "display": "Under review",
           "value": 1,
-          "asOf": "Feb 2026",
+          "asOf": "Dec 2026",
           "source": [
             "wwc_home",
             "ies_reimagining",
-            "cr_fy2027"
+            "ies_evidence_hubs_2027",
+            "cr_fy2027_further"
           ],
-          "note": "The What Works Clearinghouse remains the federal evidence review, inside an agency publishing a restructuring strategy and now funded by a continuing resolution that expires December 11, 2026. Evidence for ESSA at Johns Hopkins is the independent alternative."
+          "note": "The What Works Clearinghouse remains the federal evidence review, inside an agency publishing a restructuring strategy and funded by a continuing resolution now extended to March 19, 2027. On December 18 IES posted a competition for up to four Education Evidence Hubs (literacy; STEM; evidence-based practice systems; secondary-to-workforce transitions), each up to $1.5M a year for five years, applications due March 4, 2027. Evidence for ESSA at Johns Hopkins is the independent alternative."
         },
         {
           "id": "efe_catalog",
@@ -226,11 +232,12 @@
         {
           "cells": [
             "Federal government, via the Section 25F scholarship tax credit",
-            "A federal credit of up to $1,700 per taxpayer for contributions to approved scholarship-granting organizations, starting January 1, 2027. Thirty states had filed an advance election to participate as of September 14, 2026, under Revenue Procedure 2026-6",
+            "A federal credit of up to $1,700 per taxpayer for contributions to approved scholarship-granting organizations, available from January 1, 2027. The IRS list of jurisdictions that elected to participate for 2027 shows 37 states and the District of Columbia (files current as of January 1, 2027), up from 30 entries on September 14, 2026; states may submit or amend their scholarship-organization lists until February 16, 2027",
             "Demand-side capital at a scale no philanthropy can match, routed to tuition at private schools and microschools rather than to new public-school buildings. It changes who a new public school competes with for students, not how many public seats exist"
           ],
-          "tier": "Sept 2026",
+          "tier": "Jan 2027",
           "source": [
+            "irs_fstc_list_2027",
             "irs_fstc_states_2026",
             "irs_fstc_2026"
           ]
@@ -292,10 +299,11 @@
         },
         {
           "headline": "Whether an AI tutor adds learning or displaces it.",
-          "detail": "The two best-powered randomized trials point opposite ways. In 18 Tennessee middle schools, Khanmigo produced roughly 0.06 to 0.08 SD a year, similar to Khan practice without the AI. In a trial of 2,379 undergraduates at a large U.S. public university, access to a course-integrated AI tutor cut final grades by 0.37 SD and engagement with existing coursework by 0.90 SD, with larger losses for first-generation students. The populations and settings differ and neither settles the K-12 question. But the mechanism the second proposes, displacement rather than augmentation, is the one an AI-first school design most needs to rule out, and nobody has yet.",
+          "detail": "The two best-powered randomized trials point opposite ways. In 18 Tennessee middle schools, Khanmigo produced roughly 0.06 to 0.08 SD a year, similar to Khan practice without the AI. In a trial of 2,379 undergraduates at a large U.S. public university, access to a course-integrated AI tutor cut final grades by 0.37 SD and engagement with existing coursework by 0.90 SD, with larger losses for first-generation students. The populations and settings differ and neither settles the K-12 question. But the mechanism the second proposes, displacement rather than augmentation, is the one an AI-first school design most needs to rule out, and nobody has yet. A third randomized study, of an AI literacy tutor in two high-poverty elementary districts, suggests a prior problem: students barely used it, even with a human tutor encouraging them, and reading did not improve.",
           "source": [
             "nber_khanmigo_2026",
-            "edwp_ai_tutor_2026"
+            "edwp_ai_tutor_2026",
+            "edwp_access_ai_2026"
           ]
         }
       ]

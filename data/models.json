@@ -254,12 +254,12 @@
           "cells": [
             "Unbound Academy",
             "Arizona's tuition-free virtual charter for grades 4 to 8, approved by the state charter board, running the same two-hour model with no teachers delivering core academics",
-            "State assessment results against comparable Arizona students. The school opened in 2025–26, so spring 2026 AASA is its first test. ProPublica and The Texas Tribune reported preliminary scores presented to the school's oversight board: 28% of students proficient in English language arts against the 65% its charter application projected, and 10% in math against a projected 60%. They are still not confirmed on a state page: as of December 1, 2026 Arizona's public report card for the school still opens on 2024–25, and the math and ELA assessment file the Department added to its data page in November could not be opened for this edition (it sits behind bot protection and exceeds 50 MB), so the figures are quoted as reported and should be checked against the official release. Virtual charters are the one segment CREDO found strongly negative nationally, and the preliminary numbers are consistent with that prior"
+            "State assessment results against comparable Arizona students. The school opened in 2025–26, so spring 2026 AASA is its first test. ProPublica and The Texas Tribune reported preliminary scores presented to the school's oversight board: 28% of students proficient in English language arts against the 65% its charter application projected, and 10% in math against a projected 60%. Arizona has now published the school's 2025–26 report card, but as of January 1, 2027 its school-level proficiency section reads 'No data available', so the preliminary figures remain unconfirmed by the state. What the report card does show: an enrollment count of 120 students, and a participation table that counts 204 students, of whom 83.8% were assessed in English language arts and 88.2% in math, below the 95% participation that federal accountability expects. Statewide, 41% of all enrolled students were proficient in English language arts and 33% in math in spring 2026. Virtual charters are the one segment CREDO found strongly negative nationally, and the preliminary numbers are consistent with that prior"
           ],
           "tier": "Too early",
           "source": [
-            "propublica_alpha_2026",
             "az_reportcard_unbound",
+            "propublica_alpha_2026",
             "az_ade_assessment_data",
             "unbound_academy",
             "credo_ncss3"
@@ -292,10 +292,13 @@
           "cells": [
             "AI tutoring inside conventional schools",
             "The counterfactual to redesigning the school: keep the school, add the tutor. Khan Academy's Khanmigo is the best-evidenced instance",
-            "Already partly settled, and the answer is sobering. A two-year randomized trial in 18 Tennessee middle schools found gains of roughly 0.06 to 0.08 SD a year, similar to Khan practice without the AI, limited by how rarely students opened it"
+            "Already partly settled, and the answer is sobering. A two-year randomized trial in 18 Tennessee middle schools found gains of roughly 0.06 to 0.08 SD a year, similar to Khan practice without the AI, limited by how rarely students opened it. A Stanford pair of randomized trials with about 350 elementary students in two high-poverty districts (EdWorkingPaper, June 2026) found the same constraint more sharply: nearly half of students given an AI literacy tutor never used it, average use was 2 to 5 minutes a week against 60 scheduled, an engagement-focused human tutor added only 1 to 4 minutes, and reading achievement did not improve"
           ],
           "tier": "Measured",
-          "source": "nber_khanmigo_2026"
+          "source": [
+            "nber_khanmigo_2026",
+            "edwp_access_ai_2026"
+          ]
         }
       ]
     },
@@ -319,6 +322,11 @@
             "napcs_enrollment_2025",
             "napcs_brief_pdf"
           ]
+        },
+        {
+          "headline": "State charter policy moved mostly one way in 2026, with one sharp exception.",
+          "detail": "By the National Alliance for Public Charter Schools' own count, more than 40 pro-charter bills with over 90 policy improvements became law in 2026, including new facilities funds in Oklahoma, Tennessee ($40M), South Carolina ($75M, shared with rural districts) and Iowa, a second statewide authorizer in Iowa and a citywide governance board in Indianapolis; four of more than 100 bills the Alliance classes as anti-charter became law. The exception is Rhode Island, which cut its statewide cap from 35 schools to 28 and imposed a three-year moratorium on new or expanded charters, including ones already approved. The Alliance expects more opposition in 2027 after the midterms.",
+          "source": "napcs_policy_2026"
         },
         {
           "headline": "Self-reported results are not evidence, and the first outside checks point the wrong way.",

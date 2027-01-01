@@ -55,8 +55,8 @@
   },
   "r2l_tracker": {
     "org": "AEI Return to Learn Tracker",
-    "title": "Chronic Absenteeism: 2017–2026 (updated Nov 24, 2026)",
-    "date": "2026-11-24",
+    "title": "Chronic Absenteeism: 2017–2026 (updated Dec 17, 2026)",
+    "date": "2026-12-17",
     "url": "https://www.returntolearntracker.net/"
   },
   "futureed_enrollment": {
@@ -823,8 +823,8 @@
   },
   "az_reportcard_unbound": {
     "org": "Arizona Department of Education",
-    "title": "Arizona School Report Cards: Unbound Academy (Oro Valley, grades 4-8; charter, online). The public report card still opens on 2024-25 as of December 1, 2026",
-    "date": "2026-12-01",
+    "title": "Arizona School Report Cards: Unbound Academy (Oro Valley, grades 4-8; charter, online), 2025-26 report card. Enrollment, participation and state comparison data are published; the school-level proficiency section reads 'No data available' as of January 1, 2027",
+    "date": "2027-01-01",
     "url": "https://azreportcards.azed.gov/schools/detail/1002640"
   },
   "act_2026": {
@@ -916,5 +916,59 @@
     "title": "Measuring the Microschool Experience: A National Analysis of Student Experiences, Family Perspectives, and Learning Outcomes",
     "date": "2026-09-16",
     "url": "https://microschoolingcenter.org/news-blog/experience"
+  },
+  "cr_fy2027_further": {
+    "org": "Congress.gov (Library of Congress)",
+    "title": "H.R.1520 - Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027: became Public Law No. 119-163 on December 12, 2026",
+    "date": "2026-12-12",
+    "url": "https://www.congress.gov/bill/119th-congress/house-bill/1520/all-actions"
+  },
+  "cr_fy2027_further_sxs": {
+    "org": "Senate Appropriations Committee",
+    "title": "Further Continuing Appropriations Act, 2027: section by section (Section 101 extends funding through March 19, 2027)",
+    "date": "2026-12",
+    "url": "https://www.appropriations.senate.gov/imo/media/doc/further_continuing_appropriations_act_2027_section_by_section.pdf"
+  },
+  "ed_res_idaho_2026": {
+    "org": "U.S. Department of Education",
+    "title": "U.S. Department of Education Approves Idaho's Returning Education to the States Waiver",
+    "date": "2026-12-02",
+    "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-approves-idahos-returning-education-states-waiver"
+  },
+  "ed_edflex_30_2026": {
+    "org": "U.S. Department of Education",
+    "title": "U.S. Department of Education Marks 30 States Approved for Ed-Flex Authority",
+    "date": "2026-12-02",
+    "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-marks-30-states-approved-ed-flex-authority"
+  },
+  "naep2026_release_date": {
+    "org": "National Assessment Governing Board",
+    "title": "The 2026 Nation's Report Card to Be Released on February 25, 2027",
+    "date": "2026-12-15",
+    "url": "https://nagb.gov/content/dam/nagb/en/documents/newsroom/press-releases/2026/2026-12-15_NAEPDateAnnouncement.pdf"
+  },
+  "ies_evidence_hubs_2027": {
+    "org": "Institute of Education Sciences",
+    "title": "FY 2027 Education Evidence Hubs (ALN 84.305E) Request for Applications",
+    "date": "2026-12-18",
+    "url": "https://ies.ed.gov/sites/default/files/ies/document/2026/12/FY2027_84305E.pdf"
+  },
+  "napcs_policy_2026": {
+    "org": "National Alliance for Public Charter Schools",
+    "title": "2026 Public Charter School Policy Wins and Threats to Watch",
+    "date": "2026-12",
+    "url": "https://statepolicies.publiccharters.org/wp-content/uploads/2026/12/NAPCS-2026_Policy-Wins-and-Threats-NOV26.pdf"
+  },
+  "irs_fstc_list_2027": {
+    "org": "Internal Revenue Service",
+    "title": "Federal Scholarship Tax Credit (FSTC) - Participating states and IRS SGO list (files current as of Jan. 1, 2027)",
+    "date": "2027-01-01",
+    "url": "https://www.irs.gov/government-entities/federal-state-local-governments/federal-scholarship-tax-credit-fstc-participating-states-and-irs-sgo-list"
+  },
+  "edwp_access_ai_2026": {
+    "org": "Annenberg Institute, Brown University (EdWorkingPapers)",
+    "title": "Access is Not Enough: Human Support Improves Engagement with AI Tutoring (EdWorkingPaper 26-1451; Robinson, Gormley, Trindade Ribeiro & Loeb)",
+    "date": "2026-06",
+    "url": "https://edworkingpapers.com/sites/default/files/ai26-1451.pdf"
   }
 }

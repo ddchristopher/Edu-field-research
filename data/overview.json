@@ -320,11 +320,11 @@
         {
           "id": "absent_2026_early",
           "label": "States reporting 2025–26 rates",
-          "display": "32",
-          "value": 32,
-          "asOf": "Nov 24, 2026",
+          "display": "36",
+          "value": 36,
+          "asOf": "Dec 17, 2026",
           "source": "r2l_tracker",
-          "note": "Up from six in August and 23 on October 30; AEI added Maine, Oregon, North Dakota, Florida and Vermont on November 24. The first six to report (CO, CT, GA, LA, MA, RI) all declined; AEI has not yet published a direction count across all 32."
+          "note": "Up from 32 on November 24; on December 17 AEI added Kentucky, Iowa and Vermont, in its words 'for 36 states with 2025-26 data'. The first six states to report (CO, CT, GA, LA, MA, RI) all declined; AEI has not yet published a direction count across all 36."
         },
         {
           "id": "absent_recovery_drag",
@@ -417,11 +417,14 @@
         {
           "id": "fstc_states",
           "label": "States opted into the federal scholarship tax credit",
-          "display": "27",
-          "value": 27,
-          "asOf": "Apr 2026",
-          "source": "irs_fstc_2026",
-          "note": "Dollar-for-dollar credit up to $1,700 for donations to scholarship organizations, starting Jan 1, 2027."
+          "display": "37 + DC",
+          "value": 37,
+          "asOf": "Jan 1, 2027",
+          "source": [
+            "irs_fstc_list_2027",
+            "irs_fstc_2026"
+          ],
+          "note": "The IRS list of participating jurisdictions for 2027, current as of January 1, 2027. Dollar-for-dollar credit up to $1,700 per taxpayer for donations to scholarship organizations, available from that date."
         }
       ]
     },
@@ -544,16 +547,21 @@
         },
         {
           "headline": "Universal choice is now the norm in a fifth of states.",
-          "detail": "Roughly 18 states offer universal or near-universal private-choice eligibility; Arizona's ESA program alone tops 99,000 students. Thirty states had filed an advance election to join the federal scholarship tax credit as of September 14, 2026, ahead of its January 1, 2027 start.",
+          "detail": "Roughly 18 states offer universal or near-universal private-choice eligibility; Arizona's ESA program alone tops 99,000 students. The federal scholarship tax credit opened on January 1, 2027 with 37 states and the District of Columbia on the IRS list of participating jurisdictions, up from 30 entries on September 14, 2026.",
           "source": [
+            "irs_fstc_list_2027",
             "irs_fstc_states_2026",
             "irs_fstc_2026"
           ]
         },
         {
-          "headline": "FY 2027 runs on a ten-week continuing resolution.",
-          "detail": "The Continuing Appropriations and Extensions Act, 2027 (P.L. 119-103) was signed September 2, 2026, funding agencies from October 1 until the earlier of December 11, 2026 or enactment of the regular bills. Education programs, including the federal statistics and evidence agencies, have no appropriation beyond that date.",
-          "source": "cr_fy2027"
+          "headline": "FY 2027 now runs on continuing resolutions to March 19.",
+          "detail": "The first FY 2027 continuing resolution (P.L. 119-103, signed September 2, 2026) ran to December 11. A second, the Further Continuing Appropriations Act, 2027 (H.R. 1520), became Public Law 119-163 on December 12 and extends funding on the same terms through March 19, 2027. Education programs, including the federal statistics and evidence agencies, still have no full-year appropriation.",
+          "source": [
+            "cr_fy2027_further",
+            "cr_fy2027_further_sxs",
+            "cr_fy2027"
+          ]
         }
       ]
     },
