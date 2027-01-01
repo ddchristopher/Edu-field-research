@@ -236,14 +236,17 @@
         {
           "cells": [
             "Alpha School and 2 Hour Learning",
-            "A private network where students do two hours of AI-tutored academics each morning and spend afternoons on workshops and projects, expanding to roughly 50 campuses including 27 newly announced. The operator reports every grade and subject scoring in the top 1% on national benchmarks, measured on NWEA MAP, SAT and AP",
-            "Independent evaluation of a comparable student population. The operator's own results are self-reported and drawn from a tuition-paying private network. The first broader test is now running: Houston ISD converted C. Martinez and Gregg elementary schools to pre-K-8 'Future 2' schools for 2026–27, with no academic requirements for admission and enrolled students carried over by default unless families opt out, so the intake is a neighbourhood mix rather than a selected one. Both schools now present themselves on their own websites as Future 2 schools enrolling for 2026–27. Scientific American reported the district pilots as tests of the Alpha model. Results from those campuses against comparable HISD schools would be the first evidence that is not the operator's own"
+            "A private network where students do two hours of AI-tutored academics each morning and spend afternoons on workshops and projects, expanding to roughly 50 campuses including 27 newly announced; ProPublica and The Texas Tribune count private schools in 17 states and Puerto Rico and more than 30 Texas campuses, most accepted into the state's new voucher program. The operator reports every grade and subject scoring in the top 1% on national benchmarks, measured on NWEA MAP, SAT and AP",
+            "Independent evaluation of a comparable student population. The operator's own results are self-reported and drawn from a tuition-paying private network, and the first outside looks at them are unfavourable. The New York Times (October 23, 2026), working from the operator's internal data, reported that only 42% of students progressed twice as fast in both math and reading, the '2x' standard in Alpha's marketing. Fortune (November 14, 2026), summarising the Times's review of the network's data, adds that about half of Alpha's K-8 private-campus students missed the math target and roughly one in five the reading target; of students who started at or below the 50th percentile nationally in math, 37% met the 2x goal by winter. The same coverage reports, from company documents, that more than 2,600 public school students in Texas and South Carolina now use Alpha's platform, and that Houston superintendent Mike Miles told the Times students spent more time on the apps than planned, cutting into other activities. ProPublica and The Texas Tribune (September 2, 2026) found that at Texas Preparatory School, an Austin charter that ran the platform in partnership with Alpha, Texas Education Agency results showed the share of students at grade level fall from 10% to zero, against the operator's claim of 50% to 60% passing. Houston ISD is not the clean test this row previously described. Its February 2026 announcement put C. Martinez and Gregg elementary schools on a 'Future 2' design whose first four hours follow the district's standard NES curriculum, with only students in the top percentile on MAP able to opt into an accelerated AI platform for reading and math, and the district says Future 2 'is not a model where artificial intelligence replaces teachers or delivers instruction independently'. Results from those campuses would test a redesigned school day, not the two-hour AI model. No public-school setting yet runs the full model on a non-selective intake with a comparison group"
           ],
           "tier": "Self-reported",
           "source": [
-            "sciam_alpha_2026",
+            "nyt_alpha_2026",
+            "fortune_alpha_2026",
+            "propublica_alpha_2026",
+            "hisd_future2_ftr_2026",
             "hisd_future2_2026",
-            "hisd_future2_schools_2026",
+            "sciam_alpha_2026",
             "alpha_school"
           ]
         },
@@ -251,11 +254,13 @@
           "cells": [
             "Unbound Academy",
             "Arizona's tuition-free virtual charter for grades 4 to 8, approved by the state charter board, running the same two-hour model with no teachers delivering core academics",
-            "State assessment results against comparable Arizona students. The school opened in 2025–26, so spring 2026 AASA is its first test, and Arizona's public report card does not carry it yet: as of October 2, 2026 the state's report cards publish results only through 2024–25, and every 2025–26 data series for the school is empty. Figures circulating in commentary cannot be traced to a published state source and are not used here. Virtual charters are the one segment CREDO found strongly negative nationally, so this design carries that prior until it is disproved"
+            "State assessment results against comparable Arizona students. The school opened in 2025–26, so spring 2026 AASA is its first test. ProPublica and The Texas Tribune reported preliminary scores presented to the school's oversight board: 28% of students proficient in English language arts against the 65% its charter application projected, and 10% in math against a projected 60%. Arizona has now published the school's 2025–26 report card, but as of January 1, 2027 its school-level proficiency section reads 'No data available', so the preliminary figures remain unconfirmed by the state. What the report card does show: an enrollment count of 120 students, and a participation table that counts 204 students, of whom 83.8% were assessed in English language arts and 88.2% in math, below the 95% participation that federal accountability expects. Statewide, 41% of all enrolled students were proficient in English language arts and 33% in math in spring 2026. Virtual charters are the one segment CREDO found strongly negative nationally, and the preliminary numbers are consistent with that prior"
           ],
           "tier": "Too early",
           "source": [
             "az_reportcard_unbound",
+            "propublica_alpha_2026",
+            "az_ade_assessment_data",
             "unbound_academy",
             "credo_ncss3"
           ]
@@ -264,13 +269,14 @@
           "cells": [
             "Microschools",
             "Small, mixed-age, self-paced schools, often in homes or storefronts, growing on the back of state voucher and education savings account programs. The Center's 2026 survey of 1,000 microschools across all 50 states, DC and Puerto Rico finds a sector that has stopped being new: one in five has been open six years or longer and 45% for three to five years. Half report that their families receive state school-choice funding, three in five rely mainly on family tuition, and 66% discount it on a sliding scale",
-            "A count anyone agrees on, and any outcome data at all. Estimates of students using a microschool as their main provider range from 750,000 to 2 million, and most operate outside state assessment and reporting entirely. The 2026 survey makes that less likely to change, not more: for the first time, operators named growth in nonacademic learning as their most desired student outcome"
+            "A count anyone agrees on, and any outcome data at all. Estimates of students using a microschool as their main provider range from 750,000 to 2 million, and most operate outside state assessment and reporting entirely. The 2026 survey makes that less likely to change, not more: for the first time, operators named growth in nonacademic learning as their most desired student outcome. The Center's first outcome study (September 2026), covering 43 self-selected microschools in 20 states, found average growth in math and ELA 'generally consistent with expected trajectories', with students performing 'no better or worse than expected', and 97% of responding families satisfied. It is the sector's own study without a comparison group, and it is a null result on academics, not a positive one"
           ],
           "tier": "Unmeasured",
           "source": [
             "nmc_sector_2026",
             "rand_microschools",
-            "cap_microschools"
+            "cap_microschools",
+            "nmc_experience_2026"
           ]
         },
         {
@@ -286,10 +292,13 @@
           "cells": [
             "AI tutoring inside conventional schools",
             "The counterfactual to redesigning the school: keep the school, add the tutor. Khan Academy's Khanmigo is the best-evidenced instance",
-            "Already partly settled, and the answer is sobering. A two-year randomized trial in 18 Tennessee middle schools found gains of roughly 0.06 to 0.08 SD a year, similar to Khan practice without the AI, limited by how rarely students opened it"
+            "Already partly settled, and the answer is sobering. A two-year randomized trial in 18 Tennessee middle schools found gains of roughly 0.06 to 0.08 SD a year, similar to Khan practice without the AI, limited by how rarely students opened it. A Stanford pair of randomized trials with about 350 elementary students in two high-poverty districts (EdWorkingPaper, June 2026) found the same constraint more sharply: nearly half of students given an AI literacy tutor never used it, average use was 2 to 5 minutes a week against 60 scheduled, an engagement-focused human tutor added only 1 to 4 minutes, and reading achievement did not improve"
           ],
           "tier": "Measured",
-          "source": "nber_khanmigo_2026"
+          "source": [
+            "nber_khanmigo_2026",
+            "edwp_access_ai_2026"
+          ]
         }
       ]
     },
@@ -315,9 +324,20 @@
           ]
         },
         {
-          "headline": "Self-reported results are not evidence, and should not be dismissed either.",
-          "detail": "Alpha's top-1% claims come from real external instruments but an unrepresentative, tuition-paying population with no comparison group. The honest position is to fund the question rather than the claim: its public-school pilots are the first design that could answer it.",
-          "source": "sciam_alpha_2026"
+          "headline": "State charter policy moved mostly one way in 2026, with one sharp exception.",
+          "detail": "By the National Alliance for Public Charter Schools' own count, more than 40 pro-charter bills with over 90 policy improvements became law in 2026, including new facilities funds in Oklahoma, Tennessee ($40M), South Carolina ($75M, shared with rural districts) and Iowa, a second statewide authorizer in Iowa and a citywide governance board in Indianapolis; four of more than 100 bills the Alliance classes as anti-charter became law. The exception is Rhode Island, which cut its statewide cap from 35 schools to 28 and imposed a three-year moratorium on new or expanded charters, including ones already approved. The Alliance expects more opposition in 2027 after the midterms.",
+          "source": "napcs_policy_2026"
+        },
+        {
+          "headline": "Self-reported results are not evidence, and the first outside checks point the wrong way.",
+          "detail": "Alpha's top-1% claims come from real external instruments but an unrepresentative, tuition-paying population with no comparison group. The New York Times reports that only 42% of Alpha students met the company's own '2x' growth standard in both math and reading, and about half of its K-8 students missed the math target; preliminary state scores reported for Unbound Academy fall far below its charter projections and were still not on an Arizona state page on December 1. Neither is an evaluation, and Houston's Future 2 campuses run the AI platform only for top-percentile students. The question is still worth funding; the claim is not.",
+          "source": [
+            "nyt_alpha_2026",
+            "fortune_alpha_2026",
+            "propublica_alpha_2026",
+            "hisd_future2_ftr_2026",
+            "hisd_future2_2026"
+          ]
         },
         {
           "headline": "The AI-school premise has a cheaper rival.",
@@ -368,6 +388,15 @@
           "display": "Tier ratings",
           "source": "efe_home",
           "note": "Where a whole-school model like BARR gets an independent tier rating rather than a self-assessment."
+        },
+        {
+          "label": "U.S. Department of Education",
+          "display": "$416M, FY 2026 state grants",
+          "source": [
+            "ed_csp_se_2026",
+            "ed_csp_2025"
+          ],
+          "note": "Eight Charter Schools Program state-entity awards on September 8, 2026, led by Texas ($149.2M); last year's record $500M round included $263M to 22 charter management organizations to replicate 147 schools."
         }
       ]
     }

@@ -20,13 +20,22 @@
     },
     {
       "id": "waiver_flexibility",
-      "label": "Federal posture on accountability",
-      "value": 1,
-      "display": "More waivers",
-      "unit": "ESEA flexibility signalled",
-      "asOf": "July 2025",
-      "source": "ed_waiver_letter_2025",
-      "note": "The Department signalled renewed interest in state flexibility and waivers under ESSA, which widens the variation in what a school rating means from state to state."
+      "label": "States granted ESEA 'Returning Education to the States' waivers",
+      "value": 11,
+      "display": "11",
+      "unit": "Iowa first; Idaho eleventh",
+      "delta": {
+        "text": "Idaho approved Dec 2, up from 10",
+        "sentiment": "neutral"
+      },
+      "asOf": "Dec 2, 2026",
+      "source": [
+        "ed_res_idaho_2026",
+        "ed_res_ok_ne_2026",
+        "ed_res_indiana_2026",
+        "ed_edflex_30_2026"
+      ],
+      "note": "Most consolidate federal funding streams; the Department puts the total that can now be consolidated at more than $167M across the 11. Indiana's goes furthest on accountability, removing the requirement that academic indicators carry much greater weight in high school ratings. Separately, Mississippi became the 30th state with Ed-Flex authority to waive some federal requirements for its own districts on December 2."
     },
     {
       "id": "nsize",
@@ -59,11 +68,14 @@
       "id": "next_naep",
       "label": "Next national achievement reading",
       "value": 2027,
-      "display": "Jan 2027",
+      "display": "Feb 25, 2027",
       "unit": "NAEP 2026, grades 4 and 8",
-      "asOf": "scheduled",
-      "source": "naep2026_schedule",
-      "note": "The first Report Card since 2024 and the first fully post-relief snapshot. Until it lands, state tests and NWEA are the only signal on whether recovery continued."
+      "asOf": "announced Dec 15, 2026",
+      "source": [
+        "naep2026_release_date",
+        "naep2026_schedule"
+      ],
+      "note": "The Governing Board set the release for February 25, 2027: math and reading, grades 4 and 8, for the nation, states and selected urban districts. The first Report Card since 2024 and the first fully post-relief snapshot."
     },
     {
       "id": "facilities_capital",
@@ -98,9 +110,13 @@
         },
         {
           "headline": "Federal flexibility is expanding, not contracting.",
-          "detail": "The Department signalled renewed openness to ESEA waivers in July 2025. More state variation follows, which makes cross-state comparison of a model's results harder precisely as networks try to expand across state lines.",
+          "detail": "Eleven states now hold ESEA waivers under the Department's Returning Education to the States initiative; Idaho became the eleventh on December 2, 2026, the same day Mississippi became the 30th state with Ed-Flex authority to waive some federal requirements for its own districts. Most waivers are about money, consolidating federal funding streams, but two reach accountability: Indiana no longer has to give academic indicators much greater weight in high school ratings, and Arkansas may count advanced students' high school test results in place of grade-level tests. More state variation follows, which makes cross-state comparison of a model's results harder precisely as networks try to expand across state lines.",
           "source": [
-            "ed_waiver_letter_2025",
+            "ed_res_idaho_2026",
+            "ed_edflex_30_2026",
+            "ed_res_ok_ne_2026",
+            "ed_res_indiana_2026",
+            "ed_res_arkansas_2026",
             "nciea_accountability_2026"
           ]
         },
@@ -144,13 +160,14 @@
           "label": "The federal evidence clearinghouse",
           "display": "Under review",
           "value": 1,
-          "asOf": "Feb 2026",
+          "asOf": "Dec 2026",
           "source": [
             "wwc_home",
             "ies_reimagining",
-            "cr_fy2027"
+            "ies_evidence_hubs_2027",
+            "cr_fy2027_further"
           ],
-          "note": "The What Works Clearinghouse remains the federal evidence review, inside an agency publishing a restructuring strategy and now funded by a continuing resolution that expires December 11, 2026. Evidence for ESSA at Johns Hopkins is the independent alternative."
+          "note": "The What Works Clearinghouse remains the federal evidence review, inside an agency publishing a restructuring strategy and funded by a continuing resolution now extended to March 19, 2027. On December 18 IES posted a competition for up to four Education Evidence Hubs (literacy; STEM; evidence-based practice systems; secondary-to-workforce transitions), each up to $1.5M a year for five years, applications due March 4, 2027. Evidence for ESSA at Johns Hopkins is the independent alternative."
         },
         {
           "id": "efe_catalog",
@@ -215,13 +232,26 @@
         {
           "cells": [
             "Federal government, via the Section 25F scholarship tax credit",
-            "A federal credit of up to $1,700 per taxpayer for contributions to approved scholarship-granting organizations, starting January 1, 2027. Thirty states had filed an advance election to participate as of September 14, 2026, under Revenue Procedure 2026-6",
+            "A federal credit of up to $1,700 per taxpayer for contributions to approved scholarship-granting organizations, available from January 1, 2027. The IRS list of jurisdictions that elected to participate for 2027 shows 37 states and the District of Columbia (files current as of January 1, 2027), up from 30 entries on September 14, 2026; states may submit or amend their scholarship-organization lists until February 16, 2027",
             "Demand-side capital at a scale no philanthropy can match, routed to tuition at private schools and microschools rather than to new public-school buildings. It changes who a new public school competes with for students, not how many public seats exist"
+          ],
+          "tier": "Jan 2027",
+          "source": [
+            "irs_fstc_list_2027",
+            "irs_fstc_states_2026",
+            "irs_fstc_2026"
+          ]
+        },
+        {
+          "cells": [
+            "U.S. Department of Education, Charter Schools Program",
+            "Eight new state-entity grants worth $416.1 million in total expected funding, awarded September 8, 2026 through the Department of Labor: Texas Education Agency $149.2M, The Mind Trust $68.9M, Florida $53.9M, South Carolina $48.2M, Michigan $38.6M, Excellent Schools Washington $33.3M, Delaware $16.0M, North Dakota $8.0M",
+            "Federal start-up and replication money is at a high and concentrated in a few states, Texas above all. For a funder, it lowers the cost of opening in those states and raises the premium on knowing which of the new schools work"
           ],
           "tier": "Sept 2026",
           "source": [
-            "irs_fstc_states_2026",
-            "irs_fstc_2026"
+            "ed_csp_se_2026",
+            "ed_csp_2025"
           ]
         }
       ]
@@ -241,16 +271,22 @@
         },
         {
           "headline": "Whether AI-first schools are a model or a marketing claim.",
-          "detail": "Operators publish top-percentile results on external instruments; researchers point out there is no comparison group, the population is self-selected and tuition-paying, and that a 2025 review found intelligent tutoring barely beats non-AI tutoring built on the same active-learning principles.",
-          "source": "sciam_alpha_2026"
+          "detail": "Operators publish top-percentile results on external instruments; researchers point out there is no comparison group, the population is self-selected and tuition-paying, and that a 2025 review found intelligent tutoring barely beats non-AI tutoring built on the same active-learning principles. The autumn moved the argument without settling it: the New York Times reported that only 42% of Alpha students met the company's own '2x' growth standard in both subjects, and, as summarised by Fortune, that about half of its K-8 students missed the math target. Stanford's November 2026 review of 52 causal studies of generative AI in education found it more likely to help when students use it to learn than when it does their work, and only five of the new student-facing studies were in U.S. K-12. None of this is an evaluation of an AI-first school, and no public-school pilot yet runs the full model against a comparison group.",
+          "source": [
+            "sciam_alpha_2026",
+            "nyt_alpha_2026",
+            "fortune_alpha_2026",
+            "scale_ai_evidence_2026_11"
+          ]
         },
         {
           "headline": "How many microschool students exist.",
-          "detail": "Estimates run from 750,000 to 2 million depending on definition, and most microschools sit outside state assessment entirely. The Center's own 2026 survey reports that operators now rank growth in nonacademic learning as their most desired student outcome, so the measurement gap is becoming a design choice rather than a growing pain. A sector that cannot be counted cannot be evaluated, which is an argument for funding measurement before models.",
+          "detail": "Estimates run from 750,000 to 2 million depending on definition, and most microschools sit outside state assessment entirely. The Center's own 2026 survey reports that operators now rank growth in nonacademic learning as their most desired student outcome, so the measurement gap is becoming a design choice rather than a growing pain. The Center's first outcome study, of 43 self-selected microschools in 20 states, found average growth 'generally consistent with expected trajectories', no better or worse than expected, alongside very high family satisfaction. A sector that cannot be counted cannot be evaluated, which is an argument for funding measurement before models.",
           "source": [
             "rand_microschools",
             "cap_microschools",
-            "nmc_sector_2026"
+            "nmc_sector_2026",
+            "nmc_experience_2026"
           ]
         },
         {
@@ -263,10 +299,11 @@
         },
         {
           "headline": "Whether an AI tutor adds learning or displaces it.",
-          "detail": "The two best-powered randomized trials point opposite ways. In 18 Tennessee middle schools, Khanmigo produced roughly 0.06 to 0.08 SD a year, similar to Khan practice without the AI. In a trial of 2,379 undergraduates at a large U.S. public university, access to a course-integrated AI tutor cut final grades by 0.37 SD and engagement with existing coursework by 0.90 SD, with larger losses for first-generation students. The populations and settings differ and neither settles the K-12 question. But the mechanism the second proposes, displacement rather than augmentation, is the one an AI-first school design most needs to rule out, and nobody has yet.",
+          "detail": "The two best-powered randomized trials point opposite ways. In 18 Tennessee middle schools, Khanmigo produced roughly 0.06 to 0.08 SD a year, similar to Khan practice without the AI. In a trial of 2,379 undergraduates at a large U.S. public university, access to a course-integrated AI tutor cut final grades by 0.37 SD and engagement with existing coursework by 0.90 SD, with larger losses for first-generation students. The populations and settings differ and neither settles the K-12 question. But the mechanism the second proposes, displacement rather than augmentation, is the one an AI-first school design most needs to rule out, and nobody has yet. A third randomized study, of an AI literacy tutor in two high-poverty elementary districts, suggests a prior problem: students barely used it, even with a human tutor encouraging them, and reading did not improve.",
           "source": [
             "nber_khanmigo_2026",
-            "edwp_ai_tutor_2026"
+            "edwp_ai_tutor_2026",
+            "edwp_access_ai_2026"
           ]
         }
       ]
